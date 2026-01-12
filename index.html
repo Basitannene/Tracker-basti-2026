@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tracker Anual 2026 - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="header">
+        <h1>Rutina Espartana 2026 ⚔️</h1>
+        <div class="controles">
+            <label>Semana:</label>
+            <select id="selectorSemana"></select>
+        </div>
+    </div>
+
+    <div id="app" class="tabla-contenedor"></div>
+
+    <div class="stats-grid">
+        <div class="card">
+            <h3>Rendimiento Semanal</h3>
+            <div class="stat-numero" id="semana-porcentaje">0%</div>
+            <div class="barra-fondo">
+                <div class="barra-progreso" id="barra-semana"></div>
+            </div>
+            <div class="detalles">
+                <span class="verde">Hecho: <b id="semana-hecho">0</b></span>
+                <span class="rojo">Pendiente: <b id="semana-falta">0</b></span>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Progreso Anual (2026)</h3>
+            <div class="stat-numero" id="anual-porcentaje">0%</div>
+            <div class="barra-fondo">
+                <div class="barra-progreso anual" id="barra-anual"></div>
+            </div>
+            <div class="detalles">
+                <span>Total completado: <b id="anual-total">0</b> hábitos</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="heatmap-container">
+        <h3>Vista de Pájaro (52 Semanas) 🦅</h3>
+        <div id="heatmap" class="heatmap-grid"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
